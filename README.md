@@ -5,7 +5,7 @@ Turn Arabic text — a quote, an announcement, a shop offer — into a
 Instagram or anywhere else. Arabic letters are shaped and laid out
 right-to-left correctly, every time.
 
-<!-- SAMPLE IMAGE: a sample card will be embedded here -->
+![Sample card](samples/sample-offer.png)
 
 [اقرأني بالعربية](README.ar.md)
 
