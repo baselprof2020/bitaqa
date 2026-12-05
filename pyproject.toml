@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitaqa"
+version = "0.1.0"
+description = "Turn Arabic text into beautiful, shareable image cards — correct Arabic shaping and RTL layout, ready for social media"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Mahmoud El-Beheiry" },
+]
+keywords = [
+    "arabic",
+    "image",
+    "card",
+    "social-media",
+    "pillow",
+    "rtl",
+    "text-to-image",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Arabic",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Text Processing :: Linguistic",
+    "Typing :: Typed",
+]
+dependencies = [
+    "Pillow>=9.0",
+    "arabic-reshaper>=3.0",
+    "python-bidi>=0.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/baselprof2020/bitaqa"
+Repository = "https://github.com/baselprof2020/bitaqa"
+Issues = "https://github.com/baselprof2020/bitaqa/issues"
+Changelog = "https://github.com/baselprof2020/bitaqa/blob/main/CHANGELOG.md"
+
+[project.scripts]
+bitaqa = "bitaqa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bitaqa = ["py.typed", "assets/*.ttf", "assets/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
