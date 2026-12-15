@@ -5,7 +5,11 @@ Turn Arabic text — a quote, an announcement, a shop offer — into a
 Instagram or anywhere else. Arabic letters are shaped and laid out
 right-to-left correctly, every time.
 
-![Sample card](samples/sample-offer.png)
+![Before vs after: disconnected, reversed Arabic letters without shaping, and a correctly shaped bitaqa card](https://raw.githubusercontent.com/baselprof2020/bitaqa/main/samples/before-after.png)
+
+| Shop offer (`midnight`) | Quote (`teal`) | Story (`sunset`) |
+|---|---|---|
+| ![Sample offer card](https://raw.githubusercontent.com/baselprof2020/bitaqa/main/samples/sample-offer.png) | ![Sample quote card](https://raw.githubusercontent.com/baselprof2020/bitaqa/main/samples/sample-quote.png) | ![Sample story card](https://raw.githubusercontent.com/baselprof2020/bitaqa/main/samples/sample-story.png) |
 
 [اقرأني بالعربية](README.ar.md)
 
@@ -30,6 +34,8 @@ make_card(
 ```
 
 `make_card()` returns a PIL `Image` and saves it when `output` is given.
+
+If bitaqa saves you time, consider giving it a ⭐ on GitHub.
 
 ## Command line
 
