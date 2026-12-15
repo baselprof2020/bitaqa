@@ -4,6 +4,12 @@
 بشكل جميل** وجاهزة للنشر على فيسبوك وواتساب وإنستجرام. الحروف العربية
 بتتشكّل وبتتظبط من اليمين لليسار بشكل صحيح كل مرة.
 
+![قبل وبعد: حروف عربية مقطّعة ومعكوسة من غير تشكيل، وبطاقة bitaqa مظبوطة](https://raw.githubusercontent.com/baselprof2020/bitaqa/main/samples/before-after.png)
+
+| عرض محل (`midnight`) | حكمة (`teal`) | ستوري (`sunset`) |
+|---|---|---|
+| ![نموذج بطاقة عرض](https://raw.githubusercontent.com/baselprof2020/bitaqa/main/samples/sample-offer.png) | ![نموذج بطاقة حكمة](https://raw.githubusercontent.com/baselprof2020/bitaqa/main/samples/sample-quote.png) | ![نموذج بطاقة ستوري](https://raw.githubusercontent.com/baselprof2020/bitaqa/main/samples/sample-story.png) |
+
 ## التثبيت
 
 ```
